@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CGPA Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <h1>🎓 CGPA Calculator</h1>
+
+        <p>
+            Calculate Semester GPA, Running CGPA and Predict Future CGPA
+        </p>
+
+    </header>
+
+    <!-- ================= ADD SUBJECT ================= -->
+
+    <section class="subject-section">
+
+        <h2>Add Subject</h2>
+
+        <div class="subject-form">
+
+            <input
+                type="text"
+                id="subjectName"
+                placeholder="Subject Name">
+
+            <input
+                type="number"
+                id="credits"
+                placeholder="Credits">
+
+            <select id="grade">
+
+                <option value="">Select Grade</option>
+
+                <option value="10">O (10)</option>
+                <option value="9">A+ (9)</option>
+                <option value="8">A (8)</option>
+                <option value="7">B+ (7)</option>
+                <option value="6">B (6)</option>
+                <option value="5">C (5)</option>
+                <option value="0">F (0)</option>
+
+            </select>
+
+            <button id="addBtn">
+                <i class="fa-solid fa-plus"></i>
+                Add Subject
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SUBJECT TABLE ================= -->
+
+    <section>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Subject</th>
+                    <th>Credits</th>
+                    <th>Grade</th>
+                    <th>Grade Points</th>
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="subjectTable">
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+    <!-- ================= RESULT CARDS ================= -->
+
+    <section class="cards">
+
+        <div class="card">
+
+            <h3>Semester GPA</h3>
+
+            <h1 id="semesterGPA">0.00</h1>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Running CGPA</h3>
+
+            <h1 id="overallCGPA">0.00</h1>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Total Credits</h3>
+
+            <h1 id="totalCredits">0</h1>
+
+        </div>
+
+    </section>
+
+    <!-- ================= BUTTONS ================= -->
+
+    <section class="buttons">
+
+        <button id="calculateBtn">
+
+            <i class="fa-solid fa-calculator"></i>
+
+            Calculate GPA
+
+        </button>
+
+        <button id="saveSemesterBtn">
+
+            <i class="fa-solid fa-book"></i>
+
+            Save Semester
+
+        </button>
+
+        <button id="resetBtn">
+
+            <i class="fa-solid fa-trash"></i>
+
+            Reset
+
+        </button>
+
+    </section>
+
+    <!-- ================= SEMESTER HISTORY ================= -->
+
+    <section class="history">
+
+        <h2>
+
+            <i class="fa-solid fa-clock-rotate-left"></i>
+
+            Semester History
+
+        </h2>
+
+        <div id="semesterHistory">
+
+            <p class="empty">
+                No semester saved yet.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FUTURE CGPA ================= -->
+
+    <section class="prediction">
+
+        <h2>
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            Future CGPA Prediction
+
+        </h2>
+
+        <div class="prediction-form">
+
+            <input
+                type="number"
+                id="futureSemesters"
+                placeholder="Remaining Semesters">
+
+            <input
+                type="number"
+                id="expectedGPA"
+                placeholder="Expected GPA">
+
+            <button id="predictBtn">
+
+                Predict CGPA
+
+            </button>
+
+        </div>
+
+        <div class="prediction-result">
+
+            <h3>
+
+                Predicted Final CGPA
+
+            </h3>
+
+            <h1 id="predictedCGPA">
+
+                0.00
+
+            </h1>
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
